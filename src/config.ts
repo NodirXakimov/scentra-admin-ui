@@ -16,10 +16,10 @@ const config: ConfigProps = {
     mini_sidebar: false,
     setHorizontalLayout: false, // Horizontal layout
     setRTLLayout: false, // RTL layout
-    actTheme: 'ORANGE_THEME',
-    inputBg: 'ORANGE_THEME',
-    boxed: true,
-    setBorderCard: false
+    actTheme: 'INDIGO_THEME',
+    inputBg: 'INDIGO_THEME',
+    boxed: false,
+    setBorderCard: true
 };
 
 export default config;
